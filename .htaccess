@@ -1,0 +1,2 @@
+# Folder ini berisi log panggilan dan pengaturan PABX. Blokir akses lewat Apache.
+Require all denied

@@ -1,0 +1,3180 @@
+[
+{
+"code": "000",
+"msg": "MPR WDT overflow",
+"led": true,
+"cause": [
+"Kerusakan main board PABX",
+"Kesalahan proses perangkat lunak PABX",
+"Gangguan perangkat lunak akibat faktor luar"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "001",
+"msg": "SDRAM bit error",
+"led": false,
+"cause": [
+"Kerusakan main board PABX",
+"Kesalahan proses perangkat lunak PABX",
+"Gangguan perangkat lunak akibat faktor luar"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "002",
+"msg": "System Restart",
+"led": false,
+"cause": [
+"PABX dimatikan atau direset lewat Web Maintenance Console",
+"Sakelar daya PABX dimatikan lalu dinyalakan",
+"Listrik padam",
+"PABX mereset diri karena gangguan sistem atau pemulihan sistem"
+],
+"fix": [
+"Hanya pemberitahuan bahwa sistem telah direset"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "003",
+"msg": "System start up error",
+"led": true,
+"cause": [
+"Kerusakan main board PABX",
+"Kesalahan proses perangkat lunak PABX",
+"Gangguan perangkat lunak akibat faktor luar"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "004",
+"msg": "Common process error (Minor)",
+"led": false,
+"cause": [
+"Kerusakan main board PABX",
+"Kesalahan proses perangkat lunak PABX",
+"Gangguan perangkat lunak akibat faktor luar"
+],
+"fix": [
+"Hanya pemberitahuan: PABX pulih otomatis dari gangguan perangkat lunak ringan"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "005",
+"msg": "Common process error (Major)",
+"led": true,
+"cause": [
+"Kerusakan main board PABX",
+"Kesalahan proses perangkat lunak PABX",
+"Gangguan perangkat lunak akibat faktor luar"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "006",
+"msg": "Common process error (Critical)",
+"led": true,
+"cause": [
+"Kerusakan main board PABX",
+"Kesalahan proses perangkat lunak PABX",
+"Gangguan perangkat lunak akibat faktor luar"
+],
+"fix": [
+"PABX pulih otomatis lewat reset sistem dari gangguan perangkat lunak berat",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "010",
+"msg": "Incorrect AC shut down",
+"led": true,
+"cause": [
+"Listrik AC dimatikan dengan cara yang salah",
+"Gangguan catu daya (misalnya listrik padam, derau listrik, masalah UPS)",
+"Kabel AC longgar atau putus",
+"Kerusakan rangkaian catu daya"
+],
+"fix": [
+"Sebelum mematikan daya PABX, lakukan System Shutdown lewat Web Maintenance Console (lihat \"5.5 System Control—System Shutdown\" di PC Programming Manual)",
+"Periksa sistem catu daya",
+"Periksa apakah kabel AC tersambung dengan benar",
+"Periksa kabel AC",
+"Ganti kabel AC (matikan PABX dulu saat mengganti)"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "011",
+"msg": "DC power down",
+"led": false,
+"cause": [
+"Listrik AC mati",
+"Kerusakan rangkaian catu daya (PSU, back board)",
+"Terdeteksi arus berlebih (korsleting pada kartu opsional)"
+],
+"fix": [
+"Periksa sistem catu daya",
+"Periksa apakah kabel AC tersambung dengan benar",
+"Periksa kabel AC",
+"Ganti kabel AC (matikan PABX dulu saat mengganti)"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "012",
+"msg": "RAM battery low",
+"led": true,
+"cause": [
+"Baterai habis",
+"Kerusakan main board PABX"
+],
+"fix": [
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "014",
+"msg": "FAN Alarm",
+"led": true,
+"cause": [
+"Kipas rusak"
+],
+"fix": [
+"Periksa apakah ada benda yang mengganjal kipas",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "016",
+"msg": "CS overload",
+"led": false,
+"cause": [
+"Kabel rusak",
+"CS rusak",
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Periksa diameter dan panjang kabel",
+"Ganti CS",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "017",
+"msg": "BRI port overload",
+"led": false,
+"cause": [
+"Kabel rusak",
+"Perangkat terminal ISDN rusak",
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Periksa kabel",
+"Ganti perangkat terminal yang rusak",
+"Periksa jumlah perangkat terminal yang tersambung",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "020",
+"msg": "CF access error",
+"led": true,
+"cause": [
+"CF Card rusak",
+"CF Card tidak tersambung dengan baik",
+"Kerusakan main board PABX"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Pastikan CF Card terpasang dengan benar",
+"Ganti CF Card",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "023",
+"msg": "System data file version error",
+"led": false,
+"cause": [
+"File sistem di CF Card versi lama",
+"File sistem di CF Card rusak"
+],
+"fix": [
+"Pulihkan file cadangan",
+"Pasang ulang perangkat lunak"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "024",
+"msg": "System initialisation file version error",
+"led": false,
+"cause": [
+"File sistem di CF Card versi lama",
+"File sistem di CF Card rusak"
+],
+"fix": [
+"Pulihkan file cadangan",
+"Pasang ulang perangkat lunak"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "025",
+"msg": "Card initialisation file version error",
+"led": false,
+"cause": [
+"File sistem di CF Card versi lama",
+"File sistem di CF Card rusak"
+],
+"fix": [
+"Pulihkan file cadangan",
+"Pasang ulang perangkat lunak"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "026",
+"msg": "LCD file version error",
+"led": false,
+"cause": [
+"File sistem di CF Card versi lama",
+"File sistem di CF Card rusak"
+],
+"fix": [
+"Pulihkan file cadangan",
+"Pasang ulang perangkat lunak"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "027",
+"msg": "System data file checksum error",
+"led": false,
+"cause": [
+"File sistem di CF Card versi lama",
+"File sistem di CF Card rusak"
+],
+"fix": [
+"Pulihkan file cadangan",
+"Pasang ulang perangkat lunak"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "028",
+"msg": "System initialisation file checksum error",
+"led": false,
+"cause": [
+"File sistem di CF Card versi lama",
+"File sistem di CF Card rusak"
+],
+"fix": [
+"Pulihkan file cadangan",
+"Pasang ulang perangkat lunak"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "029",
+"msg": "Card initialisation file checksum error",
+"led": false,
+"cause": [
+"File sistem di CF Card versi lama",
+"File sistem di CF Card rusak"
+],
+"fix": [
+"Pulihkan file cadangan",
+"Pasang ulang perangkat lunak"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "030",
+"msg": "LCD file checksum error",
+"led": false,
+"cause": [
+"File sistem di CF Card versi lama",
+"File sistem di CF Card rusak"
+],
+"fix": [
+"Pulihkan file cadangan",
+"Pasang ulang perangkat lunak"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "031",
+"msg": "System data file not found",
+"led": true,
+"cause": [
+"CF Card rusak",
+"CF Card tidak tersambung dengan baik",
+"Kerusakan main board PABX"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Ganti CF Card (matikan sakelar daya PABX dulu)",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "032",
+"msg": "System initialisation file not found",
+"led": true,
+"cause": [
+"CF Card rusak",
+"CF Card tidak tersambung dengan baik",
+"Kerusakan main board PABX"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Ganti CF Card (matikan sakelar daya PABX dulu)",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "033",
+"msg": "Card initialisation file not found",
+"led": true,
+"cause": [
+"CF Card rusak",
+"CF Card tidak tersambung dengan baik",
+"Kerusakan main board PABX"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Ganti CF Card (matikan sakelar daya PABX dulu)",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "034",
+"msg": "LCD file not found",
+"led": true,
+"cause": [
+"CF Card rusak",
+"CF Card tidak tersambung dengan baik",
+"Kerusakan main board PABX"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Ganti CF Card (matikan sakelar daya PABX dulu)",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "035",
+"msg": "System data file access error",
+"led": true,
+"cause": [
+"CF Card rusak",
+"CF Card tidak tersambung dengan baik",
+"Kerusakan main board PABX"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Ganti CF Card (matikan sakelar daya PABX dulu)",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "036",
+"msg": "System initialisation file access error",
+"led": true,
+"cause": [
+"CF Card rusak",
+"CF Card tidak tersambung dengan baik",
+"Kerusakan main board PABX"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Ganti CF Card (matikan sakelar daya PABX dulu)",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "037",
+"msg": "Card initialisation file access error",
+"led": true,
+"cause": [
+"CF Card rusak",
+"CF Card tidak tersambung dengan baik",
+"Kerusakan main board PABX"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Ganti CF Card (matikan sakelar daya PABX dulu)",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "038",
+"msg": "LCD file access error",
+"led": true,
+"cause": [
+"CF Card rusak",
+"CF Card tidak tersambung dengan baik",
+"Kerusakan main board PABX"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Ganti CF Card (matikan sakelar daya PABX dulu)",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "039",
+"msg": "File access error",
+"led": true,
+"cause": [
+"CF Card rusak",
+"CF Card tidak tersambung dengan baik",
+"Kerusakan main board PABX"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Ganti CF Card (matikan sakelar daya PABX dulu)",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "042",
+"msg": "Shelf FAN Alarm",
+"led": true,
+"cause": [
+"Kipas rusak (Expansion Shelf)"
+],
+"fix": [
+"Matikan PABX",
+"Periksa apakah ada benda yang mengganjal kipas",
+"Ganti kipas di shelf terkait (matikan PABX dulu saat mengganti)"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "043",
+"msg": "Expansion Shelf communication error",
+"led": true,
+"cause": [
+"Bus Cable antar-shelf tidak tersambung dengan benar",
+"Kerusakan kartu opsional: STACK-M, STACK-S"
+],
+"fix": [
+"Periksa apakah Bus Cable tersambung dengan benar",
+"Ganti kartu opsional terkait (matikan PABX dulu saat mengganti kartu STACK-M/STACK-S)"
+],
+"info": false,
+"auto": true,
+"rec": "045"
+},
+{
+"code": "044",
+"msg": "Master CS ID duplicated",
+"led": false,
+"cause": [
+"Nomor CS ID yang terdaftar sebagai Master CS ID terdeteksi ganda"
+],
+"fix": [
+"Daftarkan CS lain ke port yang sama"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "045",
+"msg": "Expansion Shelf communication recovery",
+"led": false,
+"cause": [
+"Gangguan komunikasi antar-shelf sudah pulih"
+],
+"fix": [
+"Hanya pemberitahuan bahwa komunikasi antar-shelf sudah pulih"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "046",
+"msg": "CF life is running out",
+"led": true,
+"cause": [
+"CF Card mendekati batas umur pakai"
+],
+"fix": [
+"Ganti CF Card (matikan sakelar daya PABX dulu)"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "047",
+"msg": "Program update failure",
+"led": false,
+"cause": [
+"Program Update gagal"
+],
+"fix": [
+"Pastikan file Program Update valid"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "048",
+"msg": "Program Recovery",
+"led": false,
+"cause": [
+"Program Update bermasalah sehingga versi program sebelumnya dipulihkan"
+],
+"fix": [
+"Pastikan file Program Update valid"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "049",
+"msg": "Expansion VOIP DSP link error",
+"led": true,
+"cause": [
+"Gangguan komunikasi antara mother board PABX dan kartu DSP"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Pastikan kartu DSP terpasang dengan benar (matikan sakelar daya PABX dulu)",
+"Ganti kartu DSP (matikan sakelar daya PABX dulu)",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "050",
+"msg": "L2SW error",
+"led": true,
+"cause": [
+"Kerusakan main board PABX"
+],
+"fix": [
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "051",
+"msg": "Network MSW was not transmitted. (Counter for retransmission was exceeded.)",
+"led": false,
+"cause": [
+"Pengiriman ulang notifikasi Message Waiting jaringan gagal sampai batas maksimum"
+],
+"fix": [
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Ganti kartu opsional terkait",
+"Periksa sambungan jaringan",
+"Pastikan tidak ada PABX di jaringan yang berstatus OUS atau FAULT, atau mati"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "052",
+"msg": "Network MSW was not transmitted. (Buffer for retransmission was exceeded.)",
+"led": false,
+"cause": [
+"Penampung notifikasi Message Waiting jaringan penuh, sehingga notifikasi baru tidak bisa ditambahkan"
+],
+"fix": [
+"Perbaiki sumber gangguan pengiriman Message Waiting jaringan agar pengiriman ulang berkurang",
+"Hubungi dealer untuk mencari sumber gangguan pengiriman"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "053",
+"msg": "UPS disconnected",
+"led": true,
+"cause": [
+"Sambungan antara PABX dan UPS terputus"
+],
+"fix": [
+"Periksa kabel USB dari PABX ke UPS",
+"Pastikan UPS berfungsi normal"
+],
+"info": false,
+"auto": true,
+"rec": "054"
+},
+{
+"code": "054",
+"msg": "UPS connected",
+"led": true,
+"cause": [
+"PABX tersambung ke UPS"
+],
+"fix": [
+"Hanya pemberitahuan bahwa PABX tersambung ke UPS"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "055",
+"msg": "UPS power supply start",
+"led": false,
+"cause": [
+"Listrik utama padam atau tidak stabil, PABX mulai memakai daya UPS"
+],
+"fix": [
+"Periksa kondisi listrik utama",
+"Periksa sambungan UPS ke listrik utama"
+],
+"info": false,
+"auto": false,
+"rec": "056"
+},
+{
+"code": "056",
+"msg": "UPS power supply end",
+"led": false,
+"cause": [
+"Listrik utama kembali normal, PABX berhenti memakai daya UPS"
+],
+"fix": [
+"Hanya pemberitahuan bahwa PABX berhenti memakai daya UPS"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "057",
+"msg": "UPS battery run out",
+"led": false,
+"cause": [
+"Baterai UPS habis saat memasok daya ke PABX"
+],
+"fix": [
+"Isi ulang baterai UPS",
+"Ganti UPS"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "058",
+"msg": "USB overcurrent",
+"led": true,
+"cause": [
+"Perangkat yang tersambung ke port USB menyebabkan arus berlebih"
+],
+"fix": [
+"Lepas perangkat dari port USB"
+],
+"info": false,
+"auto": true,
+"rec": ""
+},
+{
+"code": "059",
+"msg": "USB restore succeeded",
+"led": false,
+"cause": [
+"Pemulihan data dari USB berhasil"
+],
+"fix": [
+"Hanya pemberitahuan bahwa pemulihan data berhasil"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "060",
+"msg": "USB restore failed",
+"led": true,
+"cause": [
+"Pemulihan data dari USB gagal"
+],
+"fix": [
+"Pastikan data cadangan di USB valid"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "061",
+"msg": "Shelf cabinet mismatch",
+"led": true,
+"cause": [
+"Informasi kabinet Legacy GW di Web Maintenance Console berbeda dengan yang benar-benar tersambung",
+"Legacy GW yang tersambung tidak didukung"
+],
+"fix": [
+"Program ulang PABX",
+"Pastikan Legacy GW yang tersambung didukung"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "062",
+"msg": "System Data converted successfully",
+"led": false,
+"cause": [
+"System Data berhasil dikonversi saat program update"
+],
+"fix": [
+"Hanya pemberitahuan bahwa konversi berhasil"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "063",
+"msg": "Failed to convert System Data",
+"led": false,
+"cause": [
+"Konversi System Data gagal saat program update"
+],
+"fix": [
+"Konversi System Data dengan Off-line Web Maintenance Console, kirim ke PABX, lalu reboot"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "064",
+"msg": "Failed to convert System Data (Out of memory)",
+"led": false,
+"cause": [
+"Konversi System Data gagal karena ruang kosong di CF Card atau USB kurang saat program update"
+],
+"fix": [
+"Ulangi program update setelah memasang USB dengan ruang kosong yang cukup",
+"Ulangi program update setelah mengosongkan USB dengan menghapus file yang tidak perlu"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "065",
+"msg": "SD card access error",
+"led": true,
+"cause": [
+"SD card rusak",
+"SD card tidak tersambung dengan baik",
+"Kerusakan main board PABX"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Pastikan SD card terpasang dengan benar",
+"Ganti SD card",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "066",
+"msg": "SD card disconnected",
+"led": true,
+"cause": [
+"SD card tidak terpasang",
+"SD card tidak tersambung dengan baik",
+"SD card rusak",
+"Kerusakan main board PABX"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Pastikan SD card terpasang dengan benar",
+"Ganti SD card",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "067",
+"msg": "Not enough free space on SD card",
+"led": false,
+"cause": [
+"Ruang penyimpanan tidak cukup untuk menyimpan data"
+],
+"fix": [
+"Hapus file yang tidak perlu dari SD card"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "068",
+"msg": "MPR Flash ROM access error",
+"led": true,
+"cause": [
+"MPR Flash ROM rusak",
+"MPR Flash ROM tidak tersambung dengan baik",
+"Kerusakan main board PABX"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "069",
+"msg": "Not enough free space on MPR Flash ROM",
+"led": false,
+"cause": [
+"Ruang penyimpanan tidak cukup untuk menyimpan data"
+],
+"fix": [
+"Hapus file yang tidak perlu dari MPR Flash ROM"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "070",
+"msg": "Shelf cabinet limitation over",
+"led": false,
+"cause": [
+"Jumlah shelf kabinet melebihi batas"
+],
+"fix": [
+"Perpanjang Activation Key (Expansion Capacity)"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "071",
+"msg": "TCP Trace is stopped",
+"led": false,
+"cause": [
+"USB terlepas saat TCP Trace",
+"TCP Trace berhenti karena ruang kosong USB kurang"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Pastikan USB terpasang dengan benar",
+"Jalankan TCP Trace lagi setelah memasang USB dengan ruang kosong yang cukup",
+"Jalankan TCP Trace lagi setelah mengosongkan USB dengan menghapus file yang tidak perlu"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "090",
+"msg": "Over Card Limitation",
+"led": false,
+"cause": [
+"Terlalu banyak kartu opsional terpasang"
+],
+"fix": [
+"Kurangi jumlah kartu opsional"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "091",
+"msg": "PT connection over",
+"led": true,
+"cause": [
+"Terlalu banyak PT tersambung"
+],
+"fix": [
+"Kurangi jumlah PT"
+],
+"info": false,
+"auto": true,
+"rec": ""
+},
+{
+"code": "092",
+"msg": "CS connection over",
+"led": true,
+"cause": [
+"Terlalu banyak CS tersambung"
+],
+"fix": [
+"Kurangi jumlah CS"
+],
+"info": false,
+"auto": true,
+"rec": ""
+},
+{
+"code": "119",
+"msg": "Duplicate IP segment",
+"led": true,
+"cause": [
+"Segmen WAN, LAN, dan MNT tumpang tindih"
+],
+"fix": [
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "120",
+"msg": "MPR VoIP-DSP failure",
+"led": true,
+"cause": [
+"Kerusakan DSP di mother board PABX"
+],
+"fix": [
+"Abaikan jika tidak sering terjadi",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "121",
+"msg": "MPR VoIP-DSP boot failure",
+"led": false,
+"cause": [
+"Kerusakan DSP di mother board PABX"
+],
+"fix": [
+"Abaikan jika tidak sering terjadi",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "122",
+"msg": "Virtual card start up error",
+"led": false,
+"cause": [
+"Kerusakan main board PABX"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "123",
+"msg": "Duplicate IP address",
+"led": true,
+"cause": [
+"Alamat IP sama dengan perangkat lain di jaringan"
+],
+"fix": [
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "124",
+"msg": "LAN interface start up error",
+"led": false,
+"cause": [
+"Kerusakan perangkat LAN di main board PABX"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "125",
+"msg": "Login authentication failure",
+"led": false,
+"cause": [
+"Login gagal tiga kali berturut-turut"
+],
+"fix": [
+"Tunggu lebih dari 10 menit, lalu login dengan ID dan password yang benar"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "127",
+"msg": "Activation Key was expired (SHGW4)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "128",
+"msg": "Activation Key was expired (IPPT8)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "129",
+"msg": "Activation Key was expired (SPE16)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "130",
+"msg": "Activation Key was expired (IPPTS8)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "131",
+"msg": "Activation Key was expired (UCAV2)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "132",
+"msg": "Collection of date and time was failed (SNTP client)",
+"led": false,
+"cause": [
+"Server SNTP tidak aktif",
+"Gangguan jaringan"
+],
+"fix": [
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "133",
+"msg": "Acquisition of network information was failed (DHCP client)",
+"led": true,
+"cause": [
+"Server DHCP tidak aktif",
+"Gangguan jaringan"
+],
+"fix": [
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "134",
+"msg": "Extension of lease was failed (DHCP client)",
+"led": false,
+"cause": [
+"Server DHCP tidak aktif",
+"Gangguan jaringan"
+],
+"fix": [
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "135",
+"msg": "Lease time was expired (DHCP client)",
+"led": false,
+"cause": [
+"Server DHCP tidak aktif",
+"Gangguan jaringan"
+],
+"fix": [
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "136",
+"msg": "IP extension or trunk limitation over",
+"led": false,
+"cause": [
+"Jumlah ekstensi IP atau trunk melebihi batas"
+],
+"fix": [
+"Kurangi jumlah ekstensi IP atau trunk"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "137",
+"msg": "Activation Key was expired (others)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "138",
+"msg": "Two-way Recording or Mobile user limitation over",
+"led": false,
+"cause": [
+"Jumlah pengguna two-way recording atau ekstensi mobile melebihi batas"
+],
+"fix": [
+"Kurangi pengguna two-way recording atau ekstensi mobile"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "139",
+"msg": "UM channel limitation over",
+"led": false,
+"cause": [
+"Jumlah port UM melebihi batas"
+],
+"fix": [
+"Kurangi jumlah port UM yang dipakai"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "140",
+"msg": "ActivationKey was expired (Pre-installed licence)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "141",
+"msg": "ActivationKey was expired (IP extension)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "142",
+"msg": "ActivationKey was expired (Network)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "143",
+"msg": "ActivationKey was expired (UM)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "144",
+"msg": "ActivationKey was expired (Main Unit Function)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "145",
+"msg": "ActivationKey was expired (Service)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "146",
+"msg": "ActivationKey was expired (IP-CS channel expansion)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "150",
+"msg": "FTP server authentication failure",
+"led": false,
+"cause": [
+"Autentikasi gagal saat login ke server FTP",
+"Server FTP tidak aktif",
+"Gangguan jaringan"
+],
+"fix": [
+"Pastikan informasi akun (ID, password) benar",
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "151",
+"msg": "SMTP server authentication failure",
+"led": false,
+"cause": [
+"Autentikasi gagal saat login ke server SMTP",
+"Server SMTP tidak aktif",
+"Gangguan jaringan"
+],
+"fix": [
+"Pastikan informasi akun (ID, password) benar",
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "153",
+"msg": "FTP client limitation over",
+"led": false,
+"cause": [
+"Terlalu banyak klien FTP tersambung bersamaan"
+],
+"fix": [
+"Pemberitahuan bahwa jumlah klien FTP yang login ke PABX melebihi batas"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "154",
+"msg": "CA private key/certification error",
+"led": true,
+"cause": [
+"Data CA private key atau CA certificate rusak"
+],
+"fix": [
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "155",
+"msg": "Server secret key/certification error",
+"led": true,
+"cause": [
+"Data server private key atau server certificate rusak"
+],
+"fix": [
+"Hanya pemberitahuan bahwa data tersebut sudah dipulihkan otomatis"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "156",
+"msg": "E-Mail send failure",
+"led": false,
+"cause": [
+"Gangguan jaringan"
+],
+"fix": [
+"Periksa pengaturan di Web Maintenance",
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "171",
+"msg": "ActivationKey was expired (Poltys C.Bridge)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "172",
+"msg": "ActivationKey was expired (Poltys CA RCS-Start)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "173",
+"msg": "ActivationKey was expired (Poltys CA RCS-Extend)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "174",
+"msg": "ActivationKey was expired (PSDN Option-1)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "175",
+"msg": "ActivationKey was expired (PSDN Option-2)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "176",
+"msg": "ActivationKey was expired (Poltys CC Series)",
+"led": false,
+"cause": [
+"Activation Key sudah kedaluwarsa"
+],
+"fix": [
+"Perpanjang Activation Key"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "200",
+"msg": "LPR start up error (ROM NG)",
+"led": true,
+"cause": [
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Cabut lalu pasang kembali kartu opsional terkait",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "201",
+"msg": "LPR start up error (RAM NG)",
+"led": true,
+"cause": [
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Cabut lalu pasang kembali kartu opsional terkait",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "202",
+"msg": "LPR start up error (No Program)",
+"led": true,
+"cause": [
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Cabut lalu pasang kembali kartu opsional terkait",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Perbarui perangkat lunak kartu opsional terkait",
+"Ganti back board (matikan PABX dulu saat mengganti)"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "203",
+"msg": "LPR start up error (Version NG)",
+"led": true,
+"cause": [
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Cabut lalu pasang kembali kartu opsional terkait",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Perbarui perangkat lunak kartu opsional terkait",
+"Ganti back board (matikan PABX dulu saat mengganti)"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "204",
+"msg": "LPR start up error (Download NG)",
+"led": true,
+"cause": [
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Cabut lalu pasang kembali kartu opsional terkait",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Perbarui perangkat lunak kartu opsional terkait",
+"Ganti back board (matikan PABX dulu saat mengganti)"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "205",
+"msg": "LPR start up error (No response)",
+"led": true,
+"cause": [
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Cabut lalu pasang kembali kartu opsional terkait",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Perbarui perangkat lunak kartu opsional terkait",
+"Ganti back board (matikan PABX dulu saat mengganti)"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "206",
+"msg": "LPR start up error (Card type NG)",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Cabut lalu pasang kembali kartu opsional terkait",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Perbarui perangkat lunak kartu opsional terkait",
+"Ganti back board (matikan PABX dulu saat mengganti)"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "207",
+"msg": "LPR start up error (Check SUM NG)",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Cabut lalu pasang kembali kartu opsional terkait",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Perbarui perangkat lunak kartu opsional terkait",
+"Ganti back board (matikan PABX dulu saat mengganti)"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "208",
+"msg": "Instantaneous Interruption error",
+"led": false,
+"cause": [
+"Gangguan combination card akibat putus sesaat sudah pulih otomatis"
+],
+"fix": [
+"Hanya pemberitahuan bahwa combination card sudah pulih otomatis"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "211",
+"msg": "Speech path loop-back check error",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Cabut lalu pasang kembali kartu opsional terkait",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "212",
+"msg": "Echo canceller access error",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Cabut lalu pasang kembali kartu opsional terkait",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "214",
+"msg": "DSP Boot check error",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Cabut lalu pasang kembali kartu opsional terkait",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "215",
+"msg": "Framer IC access error",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Periksa apakah kartu opsional terkait terpasang dengan benar (matikan sakelar daya PABX dulu)",
+"Ubah status kartu opsional ke OUS, lalu ke INS",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "220",
+"msg": "Flash ROM access error",
+"led": false,
+"cause": [
+"Terdeteksi gangguan akses Flash ROM di kartu opsional"
+],
+"fix": [
+"Periksa apakah kartu opsional terkait terpasang dengan benar (matikan sakelar daya PABX dulu)",
+"Ubah status kartu opsional ke OUS, lalu ke INS",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "221",
+"msg": "BUS Controller access error",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional: STACK-S"
+],
+"fix": [
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Cabut lalu pasang kembali kartu opsional terkait",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "223",
+"msg": "FPGA access error",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional: FPGA"
+],
+"fix": [
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "224",
+"msg": "Expansion VoIP-DSP failure",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional: VoIP-DSP"
+],
+"fix": [
+"Abaikan jika tidak sering terjadi",
+"Pastikan kartu DSP terpasang dengan benar (matikan sakelar daya PABX dulu)",
+"Ganti kartu DSP (matikan sakelar daya PABX dulu)"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "225",
+"msg": "Expansion VoIP-DSP boot failure",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional: VoIP-DSP"
+],
+"fix": [
+"Abaikan jika tidak sering terjadi",
+"Pastikan kartu DSP terpasang dengan benar (matikan sakelar daya PABX dulu)",
+"Ganti kartu DSP (matikan sakelar daya PABX dulu)"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "226",
+"msg": "MOH failure",
+"led": false,
+"cause": [
+"Kerusakan main board PABX"
+],
+"fix": [
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "227",
+"msg": "MOH data restore",
+"led": false,
+"cause": [
+"Data MOH yang gagal terpasang (misalnya karena listrik padam) sudah dipulihkan otomatis"
+],
+"fix": [
+"Hanya pemberitahuan bahwa data MOH sudah dipasang ulang"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "230",
+"msg": "Card disconnected",
+"led": true,
+"cause": [
+"Kartu opsional tidak terpasang dengan benar",
+"Kerusakan kartu opsional",
+"Kerusakan back board"
+],
+"fix": [
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Cabut lalu pasang kembali kartu opsional terkait",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Ganti kartu opsional terkait",
+"Ganti back board (matikan PABX dulu saat mengganti)"
+],
+"info": false,
+"auto": true,
+"rec": ""
+},
+{
+"code": "231",
+"msg": "LPR alive check error",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional",
+"Kerusakan back board",
+"Kerusakan kartu MPR"
+],
+"fix": [
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Cabut lalu pasang kembali kartu opsional terkait",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Ganti kartu opsional terkait",
+"Ganti back board (matikan PABX dulu saat mengganti)",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "232",
+"msg": "MPR-LPR communication error",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional",
+"Kerusakan back board",
+"Kerusakan kartu MPR"
+],
+"fix": [
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Cabut lalu pasang kembali kartu opsional terkait",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Ganti kartu opsional terkait",
+"Ganti back board (matikan PABX dulu saat mengganti)",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "233",
+"msg": "LPR data check error",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional",
+"Kerusakan back board",
+"Kerusakan kartu MPR"
+],
+"fix": [
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Cabut lalu pasang kembali kartu opsional terkait",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Ganti kartu opsional terkait",
+"Ganti back board (matikan PABX dulu saat mengganti)",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "234",
+"msg": "DPLL clock failure",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional",
+"Kerusakan back board",
+"Kerusakan kartu MPR"
+],
+"fix": [
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Cabut lalu pasang kembali kartu opsional terkait",
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Ganti kartu opsional terkait",
+"Ganti back board (matikan PABX dulu saat mengganti)",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "235",
+"msg": "CS clock failure",
+"led": true,
+"cause": [
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "237",
+"msg": "Illegal CS connection",
+"led": false,
+"cause": [
+"Sambungan CS salah"
+],
+"fix": [
+"Sambungkan CS dengan benar"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "250",
+"msg": "T1/E1 DSP failure",
+"led": true,
+"cause": [
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "252",
+"msg": "FPGA failure",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional: FPGA"
+],
+"fix": [
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "260",
+"msg": "UM information recorded(Minor)",
+"led": false,
+"cause": [
+"Kerusakan main board PABX",
+"Kesalahan proses perangkat lunak PABX",
+"Gangguan perangkat lunak akibat faktor luar"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "261",
+"msg": "UM information recorded(Major)",
+"led": true,
+"cause": [
+"Kerusakan main board PABX",
+"Kesalahan proses perangkat lunak PABX",
+"Gangguan perangkat lunak akibat faktor luar"
+],
+"fix": [
+"Reset sistem PABX lewat Web Maintenance Console. Jika tidak bisa, matikan sakelar daya lalu nyalakan lagi",
+"Program ulang PABX",
+"Ganti unit PABX"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "262",
+"msg": "All UM ports exceeded the busy threshold time [hh:mm:ss]",
+"led": false,
+"cause": [
+"Semua port UM sibuk melebihi batas waktu",
+"[hh:mm:ss] menunjukkan lama sibuk"
+],
+"fix": [
+"Disarankan menambah Activation Key untuk UM"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "300",
+"msg": "Digital trunk out of Synchronisation",
+"led": true,
+"cause": [
+"Gangguan jaringan (trunk digital)",
+"Kerusakan kartu opsional",
+"Setelan sakelar A/B salah",
+"Setelan sakelar terminasi salah"
+],
+"fix": [
+"Periksa sinyal dari jaringan",
+"Periksa kabel",
+"Pastikan sakelar A/B di kartu opsional terkait berada di posisi A",
+"Pastikan sakelar terminasi di kartu opsional terkait benar: 120 Ω untuk konektor RJ45, 75 Ω untuk konektor BNC",
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": "390"
+},
+{
+"code": "301",
+"msg": "Digital trunk RAI Reception",
+"led": true,
+"cause": [
+"Gangguan jaringan (trunk digital)",
+"Kerusakan kartu opsional",
+"Setelan sakelar A/B salah",
+"Setelan sakelar terminasi salah"
+],
+"fix": [
+"Periksa sinyal dari jaringan",
+"Periksa kabel",
+"Pastikan sakelar A/B di kartu opsional terkait berada di posisi A",
+"Pastikan sakelar terminasi di kartu opsional terkait benar: 120 Ω untuk konektor RJ45, 75 Ω untuk konektor BNC",
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": "390"
+},
+{
+"code": "302",
+"msg": "Digital trunk AIS Reception",
+"led": true,
+"cause": [
+"Gangguan jaringan (trunk digital)",
+"Kerusakan kartu opsional",
+"Setelan sakelar A/B salah",
+"Setelan sakelar terminasi salah"
+],
+"fix": [
+"Periksa sinyal dari jaringan",
+"Periksa kabel",
+"Pastikan sakelar A/B di kartu opsional terkait berada di posisi A",
+"Pastikan sakelar terminasi di kartu opsional terkait benar: 120 Ω untuk konektor RJ45, 75 Ω untuk konektor BNC",
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": "390"
+},
+{
+"code": "303",
+"msg": "Multiframe out of Synchronisation",
+"led": true,
+"cause": [
+"Gangguan jaringan (trunk digital)",
+"Kerusakan kartu opsional",
+"Setelan sakelar A/B salah",
+"Setelan sakelar terminasi salah"
+],
+"fix": [
+"Periksa sinyal dari jaringan",
+"Periksa kabel",
+"Pastikan sakelar A/B di kartu opsional terkait berada di posisi A",
+"Pastikan sakelar terminasi di kartu opsional terkait benar: 120 Ω untuk konektor RJ45, 75 Ω untuk konektor BNC",
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": "390"
+},
+{
+"code": "304",
+"msg": "Frame error",
+"led": true,
+"cause": [
+"Gangguan jaringan (trunk digital)",
+"Kerusakan kartu opsional",
+"Setelan sakelar A/B salah",
+"Setelan sakelar terminasi salah"
+],
+"fix": [
+"Periksa sinyal dari jaringan",
+"Periksa kabel",
+"Pastikan sakelar A/B di kartu opsional terkait berada di posisi A",
+"Pastikan sakelar terminasi di kartu opsional terkait benar: 120 Ω untuk konektor RJ45, 75 Ω untuk konektor BNC",
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": "390"
+},
+{
+"code": "305",
+"msg": "Data Link failure",
+"led": true,
+"cause": [
+"Data link antara jaringan dan kartu PRI/BRI gagal",
+"Data link antara jaringan dan PABX gagal"
+],
+"fix": [
+"Periksa sambungan antara jaringan dan kartu PRI/BRI",
+"Periksa sambungan antara jaringan dan PABX"
+],
+"info": false,
+"auto": false,
+"rec": "391"
+},
+{
+"code": "306",
+"msg": "E1 Channel Block failure",
+"led": false,
+"cause": [
+"Gangguan jaringan (trunk digital)",
+"Kerusakan kartu opsional: E1",
+"Setelan sakelar A/B salah: E1",
+"Setelan sakelar terminasi salah: E1"
+],
+"fix": [
+"Periksa sinyal dari jaringan",
+"Periksa kabel",
+"Pastikan sakelar A/B di kartu opsional terkait berada di posisi A",
+"Pastikan sakelar terminasi di kartu opsional terkait benar: 120 Ω untuk konektor RJ45, 75 Ω untuk konektor BNC",
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "307",
+"msg": "LAN/WAN No Carrier",
+"led": false,
+"cause": [
+"PABX tidak tersambung ke LAN/WAN"
+],
+"fix": [
+"Periksa sambungan antara LAN/WAN dan PABX"
+],
+"info": false,
+"auto": false,
+"rec": "393"
+},
+{
+"code": "310",
+"msg": "Port Link Failure",
+"led": true,
+"cause": [
+"Kerusakan Voice Processing System",
+"Port di kartu opsional rusak"
+],
+"fix": [
+"Periksa Voice Processing System",
+"Periksa apakah kartu opsional terkait terpasang dengan benar",
+"Ganti kartu opsional terkait"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "328",
+"msg": "The LoopBack(PRI23) was established by Network",
+"led": false,
+"cause": [
+"Penyedia jaringan sedang mendiagnosis jalur PRI"
+],
+"fix": [
+"Hubungi penyedia jaringan"
+],
+"info": false,
+"auto": false,
+"rec": "397"
+},
+{
+"code": "329",
+"msg": "Data Link failure",
+"led": false,
+"cause": [
+"Data link antara PT dan PABX gagal"
+],
+"fix": [
+"Periksa sambungan antara PT dan PABX"
+],
+"info": false,
+"auto": false,
+"rec": "398"
+},
+{
+"code": "330",
+"msg": "Loop current detection error",
+"led": false,
+"cause": [
+"Terdeteksi gangguan loop current pada LCOT"
+],
+"fix": [
+"Kembalikan status trunk terkait ke In Service",
+"Masukkan nomor fitur untuk menghapus status Busy Out",
+"Status trunk otomatis kembali ke In Service oleh diagnosis sistem harian pada jam yang sudah diprogram"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "353",
+"msg": "IP-PT DSP failure",
+"led": false,
+"cause": [
+"IP-PT rusak"
+],
+"fix": [
+"IP-PT reboot otomatis jika gangguannya sementara",
+"Ganti IP-PT terkait jika tidak reboot"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "360",
+"msg": "IP-PT SUB-CPU failure",
+"led": false,
+"cause": [
+"IP-PT rusak"
+],
+"fix": [
+"IP-PT reboot otomatis jika gangguannya sementara",
+"Ganti IP-PT terkait jika tidak reboot"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "361",
+"msg": "IP-PT DHCP server no response",
+"led": false,
+"cause": [
+"Server DHCP tidak aktif",
+"Gangguan jaringan"
+],
+"fix": [
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "362",
+"msg": "IP-PT Rebooted (cause DHCP server)",
+"led": false,
+"cause": [
+"Server DHCP tidak aktif",
+"Gangguan jaringan",
+"Konfigurasi jaringan berubah"
+],
+"fix": [
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "363",
+"msg": "PPPoE connection was disconnected",
+"led": false,
+"cause": [
+"Gangguan jaringan"
+],
+"fix": [
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "364",
+"msg": "PPPoE authentication failure",
+"led": false,
+"cause": [
+"Informasi akun (ID, password) yang dimasukkan salah",
+"Gangguan jaringan"
+],
+"fix": [
+"Pastikan informasi akun (ID, password) benar",
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "365",
+"msg": "SIP Server connection was disconnected",
+"led": false,
+"cause": [
+"Server SIP tidak aktif",
+"Gangguan jaringan"
+],
+"fix": [
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "366",
+"msg": "SIP Server authentication failure",
+"led": false,
+"cause": [
+"Informasi akun (ID, password) yang dimasukkan salah",
+"Gangguan jaringan"
+],
+"fix": [
+"Pastikan informasi akun (ID, password) benar",
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "367",
+"msg": "DDNS Server connection error",
+"led": true,
+"cause": [
+"Server DDNS tidak aktif",
+"Gangguan jaringan"
+],
+"fix": [
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "368",
+"msg": "IP-CS synchronisation failure",
+"led": false,
+"cause": [
+"IP-CS tidak sinkron dengan CS lain"
+],
+"fix": [
+"Atur air synchronisation group yang sesuai",
+"Lihat Quick Installation Guide KX-NCP0158"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "369",
+"msg": "IP-CS Handover error",
+"led": false,
+"cause": [
+"Master CS2 tidak sinkron dengan Master CS1"
+],
+"fix": [
+"Ubah status Master CS2 ke OUS lalu kembali ke INS lewat Web Maintenance Console",
+"Lihat Quick Installation Guide KX-NCP0158"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "372",
+"msg": "NDSS message over IPGW notification - caused by IPGW Tx resource limitation",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Abaikan jika tidak sering terjadi",
+"Ubah status kartu IP-GW ke Out of Service, lalu kembali ke In Service"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "373",
+"msg": "NDSS message over IPGW notification - caused by IPGW Rx resource limitation",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Abaikan jika tidak sering terjadi",
+"Ubah status kartu IP-GW ke Out of Service, lalu kembali ke In Service"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "374",
+"msg": "NDSS message over IPGW notification - caused by shortage of IPGW resource",
+"led": false,
+"cause": [
+"Kerusakan kartu opsional"
+],
+"fix": [
+"Abaikan jika tidak sering terjadi",
+"Ubah status kartu IP-GW ke Out of Service, lalu kembali ke In Service"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "375",
+"msg": "NDSS message over IPGW notification - caused by Network side",
+"led": false,
+"cause": [
+"Gangguan jaringan"
+],
+"fix": [
+"Abaikan jika tidak sering terjadi",
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "379",
+"msg": "IP-CS alive check error (Sync Master CS1)",
+"led": false,
+"cause": [
+"IP-CS rusak (Sync Master CS1)",
+"Gangguan jaringan"
+],
+"fix": [
+"Periksa sambungan jaringan",
+"Lihat manual KX-NS0154"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "380",
+"msg": "IP-CS alive check error (Sync Master CS2, Sync Slave)",
+"led": false,
+"cause": [
+"IP-CS rusak (Sync Master CS2, Sync Slave)",
+"Gangguan jaringan"
+],
+"fix": [
+"Periksa sambungan jaringan",
+"Lihat manual KX-NS0154"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "381",
+"msg": "IP-CS LAN Synchronisation Group limitation over",
+"led": false,
+"cause": [
+"Setelan LAN Synchronisation Group salah"
+],
+"fix": [
+"Atur LAN Synchronisation Group yang sesuai",
+"Lihat manual KX-NS0154"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "382",
+"msg": "IP-CS LAN connection check error",
+"led": false,
+"cause": [
+"Gangguan jaringan"
+],
+"fix": [
+"Periksa sambungan jaringan",
+"Lihat manual KX-NS0154"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "383",
+"msg": "IP-CS IGMP Querier not found",
+"led": false,
+"cause": [
+"Gangguan jaringan"
+],
+"fix": [
+"Periksa sambungan jaringan",
+"Lihat manual KX-NS0154"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "390",
+"msg": "Digital signal synchronisation established",
+"led": false,
+"cause": [
+"Sinkronisasi jalur digital terbentuk atau pulih"
+],
+"fix": [
+"Hanya pemberitahuan, bukan gangguan"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "391",
+"msg": "Data Link established",
+"led": false,
+"cause": [
+"Sambungan dengan PC Phone/PC Console terbentuk atau pulih"
+],
+"fix": [
+"Hanya pemberitahuan, bukan gangguan",
+"Jika sering muncul bersama 305 Data Link failure, periksa sambungannya"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "392",
+"msg": "Clock master card selected",
+"led": false,
+"cause": [
+"Clock master card berpindah ke kartu yang ditunjukkan sub code"
+],
+"fix": [
+"Pastikan kartu yang terpilih sebagai clock master sudah benar"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "393",
+"msg": "LAN/WAN Carrier detected",
+"led": false,
+"cause": [
+"PABX tersambung ke LAN/WAN"
+],
+"fix": [
+"Hanya pemberitahuan bahwa LAN/WAN tersambung"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "397",
+"msg": "The LoopBack(PRI23) was canceled by Network",
+"led": false,
+"cause": [
+"Penyedia jaringan selesai mendiagnosis jalur PRI"
+],
+"fix": [
+"Hanya pemberitahuan, bukan gangguan"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "398",
+"msg": "Data Link established",
+"led": false,
+"cause": [
+"Sambungan dengan PT terbentuk atau pulih"
+],
+"fix": [
+"Hanya pemberitahuan, bukan gangguan",
+"Jika sering muncul bersama 329 Data Link failure, periksa sambungannya"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "500",
+"msg": "Acquisition of DNS Server Address was failed (DNS Server)",
+"led": false,
+"cause": [
+"Gagal mendapatkan alamat server DNS"
+],
+"fix": [
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "501",
+"msg": "No response from DNS Server",
+"led": false,
+"cause": [
+"Server DNS tidak aktif",
+"Gangguan jaringan"
+],
+"fix": [
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "502",
+"msg": "No response from STUN Server",
+"led": false,
+"cause": [
+"Server STUN tidak aktif",
+"Gangguan jaringan"
+],
+"fix": [
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "510",
+"msg": "SMDR disconnect",
+"led": true,
+"cause": [
+"Kabel RS-232C tidak tersambung",
+"Kabel RS-232C putus",
+"Printer (perangkat terminal) rusak"
+],
+"fix": [
+"Periksa kabel RS-232C",
+"Periksa perangkat terminal"
+],
+"info": false,
+"auto": true,
+"rec": "",
+"note": "Untuk SMDR lewat LAN, alarm ini muncul saat PC pembaca SMDR (aplikasi ini atau HyperTerminal) terputus dari PABX."
+},
+{
+"code": "520",
+"msg": "CTI link failure",
+"led": false,
+"cause": [
+"Kabel RS-232C/LAN tidak tersambung",
+"Gangguan CTI-Application"
+],
+"fix": [
+"Periksa kabel RS-232C/LAN",
+"Periksa CTI-Application"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "521",
+"msg": "CTI Monitor stopped",
+"led": false,
+"cause": [
+"Sambungan PC Console atau CTI-Application terputus karena beban tinggi"
+],
+"fix": [
+"Coba sambungkan ke PABX lagi nanti"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "522",
+"msg": "PC Console disconnected",
+"led": false,
+"cause": [
+"Sambungan PC Console atau CTI-Application terputus karena beban tinggi"
+],
+"fix": [
+"Coba sambungkan ke PABX lagi nanti"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "523",
+"msg": "First Party CTI disconnected",
+"led": false,
+"cause": [
+"Sambungan PC Console atau CTI-Application terputus karena beban tinggi"
+],
+"fix": [
+"Coba sambungkan ke PABX lagi nanti"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "524",
+"msg": "CT Link disconnected (No memory)",
+"led": false,
+"cause": [
+"Sambungan PC Console atau CTI-Application terputus karena beban tinggi"
+],
+"fix": [
+"Coba sambungkan ke PABX lagi nanti"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "525",
+"msg": "CT Link no response",
+"led": false,
+"cause": [
+"Kabel RS-232C/LAN tidak tersambung",
+"Gangguan CTI-Application"
+],
+"fix": [
+"Periksa kabel RS-232C/LAN",
+"Periksa CTI-Application"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "526",
+"msg": "CT Link disconnected (No response)",
+"led": false,
+"cause": [
+"Kabel RS-232C/LAN tidak tersambung",
+"Gangguan CTI-Application"
+],
+"fix": [
+"Periksa kabel RS-232C/LAN",
+"Periksa CTI-Application"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "527",
+"msg": "CDR retry out",
+"led": false,
+"cause": [
+"Kabel RS-232C/LAN tidak tersambung",
+"Gangguan CTI-Application"
+],
+"fix": [
+"Periksa kabel RS-232C/LAN",
+"Periksa CTI-Application"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "528",
+"msg": "Multi site start up error (SD card not installed)",
+"led": false,
+"cause": [
+"SD card tidak terpasang saat sambungan multi site dimulai"
+],
+"fix": [
+"Pastikan SD card terpasang dengan benar",
+"Ganti SD card"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "529",
+"msg": "Multi site alive check retry",
+"led": false,
+"cause": [
+"Komunikasi antar-lokasi tidak stabil"
+],
+"fix": [
+"Periksa semua kabel antar-lokasi, serta pastikan hub, router, dan perangkat lain bekerja",
+"Pastikan kecepatan transmisi antar-lokasi mencukupi",
+"Pastikan semua perangkat di lokasi lain menyala",
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "530",
+"msg": "Multi site connection error",
+"led": true,
+"cause": [
+"Terjadi gangguan komunikasi antar-lokasi"
+],
+"fix": [
+"Periksa semua kabel antar-lokasi, serta pastikan hub, router, dan perangkat lain bekerja",
+"Pastikan kecepatan transmisi antar-lokasi mencukupi",
+"Pastikan semua perangkat di lokasi lain menyala",
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": true,
+"rec": "531"
+},
+{
+"code": "531",
+"msg": "Multi site connection recovery",
+"led": true,
+"cause": [
+"Gangguan komunikasi antar-lokasi sudah pulih"
+],
+"fix": [
+"Hanya pemberitahuan bahwa komunikasi antar-lokasi sudah pulih"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "532",
+"msg": "Multi site data sync error",
+"led": true,
+"cause": [
+"Terjadi gangguan komunikasi antar-lokasi"
+],
+"fix": [
+"Periksa semua kabel antar-lokasi, serta pastikan hub, router, dan perangkat lain bekerja",
+"Pastikan semua perangkat di lokasi lain menyala",
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "533",
+"msg": "Unit start up error",
+"led": false,
+"cause": [
+"Terjadi gangguan komunikasi antar-lokasi saat PABX mulai menyala"
+],
+"fix": [
+"Periksa semua kabel antar-lokasi, serta pastikan hub, router, dan perangkat lain bekerja",
+"Pastikan semua perangkat di lokasi lain menyala",
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "534",
+"msg": "Unit registration denied",
+"led": false,
+"cause": [
+"Pendaftaran lokasi gagal karena versi perangkat lunak Master dan Slave berbeda"
+],
+"fix": [
+"Perbarui perangkat lunak Master atau Slave agar versinya sama (untuk Slave, login langsung ke unit Slave lalu perbarui)"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "535",
+"msg": "Change into Backup Master mode",
+"led": false,
+"cause": [
+"Gangguan di unit Master",
+"Gangguan jalur komunikasi antara Master dan Backup Master"
+],
+"fix": [
+"Periksa log error di unit Master",
+"Periksa semua kabel antar-lokasi, serta pastikan hub, router, dan perangkat lain bekerja",
+"Pastikan kecepatan transmisi antar-lokasi mencukupi",
+"Pastikan semua perangkat di lokasi lain menyala",
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": "536"
+},
+{
+"code": "536",
+"msg": "Backup Master mode was released",
+"led": false,
+"cause": [
+"Mode Backup Master dilepas"
+],
+"fix": [
+"Hanya pemberitahuan bahwa sistem kembali dari mode Backup Master"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "537",
+"msg": "Change into Isolated mode",
+"led": false,
+"cause": [
+"Gangguan di unit Master atau Backup Master",
+"Gangguan jalur komunikasi unit Slave"
+],
+"fix": [
+"Periksa log error di unit Master atau Backup Master",
+"Periksa semua kabel antar-lokasi, serta pastikan hub, router, dan perangkat lain bekerja",
+"Pastikan kecepatan transmisi antar-lokasi mencukupi",
+"Pastikan semua perangkat di lokasi lain menyala",
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": "538"
+},
+{
+"code": "538",
+"msg": "Isolated mode was released",
+"led": false,
+"cause": [
+"Mode Isolated dilepas"
+],
+"fix": [
+"Hanya pemberitahuan bahwa sistem kembali dari mode Isolated"
+],
+"info": true,
+"auto": false,
+"rec": ""
+},
+{
+"code": "539",
+"msg": "VPN error",
+"led": false,
+"cause": [
+"Terjadi gangguan komunikasi di VPN"
+],
+"fix": [
+"Periksa semua kabel antara PABX dan perangkat lain yang tersambung lewat VPN, serta pastikan hub, router, dan perangkat lain bekerja",
+"Pastikan kecepatan transmisi lewat VPN mencukupi",
+"Pastikan semua perangkat di lokasi lain menyala",
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": true,
+"rec": ""
+},
+{
+"code": "540",
+"msg": "Network Security Alarm",
+"led": false,
+"cause": [
+"Terjadi masalah keamanan seperti serangan DOS"
+],
+"fix": [
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "541",
+"msg": "NAS disconnected",
+"led": false,
+"cause": [
+"NAS tidak aktif",
+"Gangguan jaringan"
+],
+"fix": [
+"Periksa semua kabel antara PABX dan NAS, serta pastikan hub, router, dan perangkat lain bekerja",
+"Pastikan kecepatan transmisi antara PABX dan NAS mencukupi",
+"Pastikan semua perangkat lain menyala",
+"Hubungi administrator jaringan"
+],
+"info": false,
+"auto": false,
+"rec": ""
+},
+{
+"code": "542",
+"msg": "Not enough free space on NAS",
+"led": false,
+"cause": [
+"Ruang penyimpanan tidak cukup untuk menyimpan data",
+"Izin akses NAS salah"
+],
+"fix": [
+"Hapus file yang tidak perlu dari NAS",
+"Periksa izin akses NAS"
+],
+"info": false,
+"auto": false,
+"rec": ""
+}
+]
